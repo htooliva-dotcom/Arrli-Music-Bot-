@@ -1,0 +1,7 @@
+aiohttp>=3.10,<4
+psutil>=6,<8
+py-tgcalls==3.0.1
+Telethon>=1.40,<2
+yt-dlp[default]>=2026.1.1
+nodejs-wheel>=22,<25
+qrcode>=8,<9

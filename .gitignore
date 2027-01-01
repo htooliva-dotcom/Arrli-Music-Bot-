@@ -1,0 +1,29 @@
+# Secrets
+.env
+.env.*
+config.json
+*.session
+*.session-journal
+
+# Database
+*.sqlite3
+*.db
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Backups
+*.bak
+*.before-*
+backup-*/
+backups/
+
+# Logs
+*.log
+
+# System
+.DS_Store
